@@ -1,0 +1,10 @@
+# 数据集
+cifar-10-batches-py/
+cifar-10-python.tar.gz
+
+# 模型权重
+*.pth
+
+# IDE 和缓存
+.idea/
+__pycache__/
